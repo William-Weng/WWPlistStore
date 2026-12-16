@@ -10,6 +10,8 @@
 
 A lightweight plist-backed data store. The whole value lives in memory as a `Codable` struct, every change is made directly on that struct, and the entire value is written back to disk atomically. It uses an `actor` to keep reads and writes thread-safe.
 
+<img height="720" alt="Example" src="https://github.com/user-attachments/assets/b290e577-f87e-4f28-a8e9-5e5aae499bb3" />
+
 ## Features
 
 - Works with any `Codable & Sendable` type, including nested structures

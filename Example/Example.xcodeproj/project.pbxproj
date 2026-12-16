@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		818B425530D2901A00A87EDA /* WWPlistStore in Frameworks */ = {isa = PBXBuildFile; productRef = 818B425430D2901A00A87EDA /* WWPlistStore */; };
 		8193A60830D27EE40072D693 /* WWPlistStore in Frameworks */ = {isa = PBXBuildFile; productRef = 8193A60730D27EE40072D693 /* WWPlistStore */; };
 /* End PBXBuildFile section */
 
@@ -40,6 +41,7 @@
 			isa = PBXFrameworksBuildPhase;
 			files = (
 				8193A60830D27EE40072D693 /* WWPlistStore in Frameworks */,
+				818B425530D2901A00A87EDA /* WWPlistStore in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
@@ -80,6 +82,7 @@
 			name = Example;
 			packageProductDependencies = (
 				8193A60730D27EE40072D693 /* WWPlistStore */,
+				818B425430D2901A00A87EDA /* WWPlistStore */,
 			);
 			productName = Example;
 			productReference = 812A74A1307F5FC800287876 /* Example.app */;
@@ -110,7 +113,7 @@
 			mainGroup = 812A7498307F5FC800287876;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				8193A60630D27EE40072D693 /* XCLocalSwiftPackageReference "../../@WWPlistStore" */,
+				818B425330D2901A00A87EDA /* XCRemoteSwiftPackageReference "WWPlistStore" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 812A74A2307F5FC800287876 /* Products */;
@@ -357,14 +360,23 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCLocalSwiftPackageReference section */
-		8193A60630D27EE40072D693 /* XCLocalSwiftPackageReference "../../@WWPlistStore" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = "../../@WWPlistStore";
+/* Begin XCRemoteSwiftPackageReference section */
+		818B425330D2901A00A87EDA /* XCRemoteSwiftPackageReference "WWPlistStore" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/William-Weng/WWPlistStore";
+			requirement = {
+				kind = upToNextMinorVersion;
+				minimumVersion = 1.0.0;
+			};
 		};
-/* End XCLocalSwiftPackageReference section */
+/* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		818B425430D2901A00A87EDA /* WWPlistStore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 818B425330D2901A00A87EDA /* XCRemoteSwiftPackageReference "WWPlistStore" */;
+			productName = WWPlistStore;
+		};
 		8193A60730D27EE40072D693 /* WWPlistStore */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = WWPlistStore;

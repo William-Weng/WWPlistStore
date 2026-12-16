@@ -10,6 +10,8 @@
 
 以 plist 為後端的輕量級資料儲存元件。整份資料以 `Codable` struct 常駐記憶體，所有修改都在 struct 上進行，存檔時以原子寫入整份寫回磁碟。使用 `actor` 確保多執行緒安全。
 
+<img height="720" alt="Example" src="https://github.com/user-attachments/assets/b290e577-f87e-4f28-a8e9-5e5aae499bb3" />
+
 ## 特色
 
 - 支援任何 `Codable & Sendable` 的型別，巢狀結構可直接使用
