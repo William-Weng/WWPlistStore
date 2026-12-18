@@ -1,4 +1,4 @@
-[English](./README.md) | [正體中文](./README.tw.md)
+[English](./README.md) | [正體中文](./README.zh-TW.md)
 
 # [WWPlistStore](https://swiftpackageindex.com/William-Weng)
 
