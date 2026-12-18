@@ -11,16 +11,15 @@ import Foundation
 ///
 /// 整份資料常駐記憶體，所有修改都在 `value` 上進行，存檔時整份以原子寫入的方式寫回磁碟；使用 `actor` 確保多執行緒下的讀寫安全
 public actor WWPlistStore<Value: Codable & Sendable> {
-
-    public nonisolated let url: URL                                 // 檔案位置；標記為 `nonisolated`，不用 `await` 就能讀取
-
-    public private(set) var value: Value                            // 目前記憶體中的資料。外部只能讀取，修改必須透過 `update` 或 `set`，這樣每次修改都會觸發存檔邏輯
     
-    private let format: Format                                      // 檔案格式（binary / xml）
-    private let strategy: SaveStrategy                              // 存檔策略（立即 / 延遲合併 / 手動）
+    public nonisolated let url: URL                                     // 檔案位置；標記為 `nonisolated`，不用 `await` 就能讀取
+    public private(set) var value: Value                                // 目前記憶體中的資料。外部只能讀取，修改必須透過 `update` 或 `set`，這樣每次修改都會觸發存檔邏輯
     
-    private var pendingSave: Task<Void, Never>?                     // 等待中的延遲存檔任務，新的修改進來時會取消並重新計時
-    private var onError: (@Sendable (SaveStrategyError) -> Void)?   // 所有存檔失敗都會從這裡回報，錯誤型別為 `SaveStrategyError`
+    private let format: Format                                          // 檔案格式（binary / xml）
+    private let strategy: SaveStrategy                                  // 存檔策略（立即 / 延遲合併 / 手動）
+    
+    private var pendingSave: Task<Void, Never>?                         // 等待中的延遲存檔任務，新的修改進來時會取消並重新計時
+    private var errorHandler: (@Sendable (SaveStrategyError) -> Void)?  // 所有存檔失敗都會從這裡回報，錯誤型別為 `SaveStrategyError`
     
     /// 建立儲存元件 (有檔案就載入；沒有就使用預設值)
     /// - Parameters:
@@ -116,7 +115,7 @@ public extension WWPlistStore {
     
     /// 設定或更新存檔錯誤的回呼
     func onError(_ handler: (@Sendable (SaveStrategyError) -> Void)?) {
-        onError = handler
+        errorHandler = handler
     }
 }
 
@@ -167,6 +166,6 @@ private extension WWPlistStore {
         case .manual: wrapped = .manual(error)
         }
 
-        onError?(wrapped)
+        errorHandler?(wrapped)
     }
 }

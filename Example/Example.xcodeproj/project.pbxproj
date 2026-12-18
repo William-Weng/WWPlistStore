@@ -7,7 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		818B425530D2901A00A87EDA /* WWPlistStore in Frameworks */ = {isa = PBXBuildFile; productRef = 818B425430D2901A00A87EDA /* WWPlistStore */; };
+		81077BAC30D4C89000C15F54 /* WWPlistStore in Frameworks */ = {isa = PBXBuildFile; productRef = 81077BAB30D4C89000C15F54 /* WWPlistStore */; };
+		81077BAF30D4C8FB00C15F54 /* WWPlistStore in Frameworks */ = {isa = PBXBuildFile; productRef = 81077BAE30D4C8FB00C15F54 /* WWPlistStore */; };
 		8193A60830D27EE40072D693 /* WWPlistStore in Frameworks */ = {isa = PBXBuildFile; productRef = 8193A60730D27EE40072D693 /* WWPlistStore */; };
 /* End PBXBuildFile section */
 
@@ -41,7 +42,8 @@
 			isa = PBXFrameworksBuildPhase;
 			files = (
 				8193A60830D27EE40072D693 /* WWPlistStore in Frameworks */,
-				818B425530D2901A00A87EDA /* WWPlistStore in Frameworks */,
+				81077BAF30D4C8FB00C15F54 /* WWPlistStore in Frameworks */,
+				81077BAC30D4C89000C15F54 /* WWPlistStore in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
@@ -82,7 +84,8 @@
 			name = Example;
 			packageProductDependencies = (
 				8193A60730D27EE40072D693 /* WWPlistStore */,
-				818B425430D2901A00A87EDA /* WWPlistStore */,
+				81077BAB30D4C89000C15F54 /* WWPlistStore */,
+				81077BAE30D4C8FB00C15F54 /* WWPlistStore */,
 			);
 			productName = Example;
 			productReference = 812A74A1307F5FC800287876 /* Example.app */;
@@ -113,7 +116,7 @@
 			mainGroup = 812A7498307F5FC800287876;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				818B425330D2901A00A87EDA /* XCRemoteSwiftPackageReference "WWPlistStore" */,
+				81077BAD30D4C8FB00C15F54 /* XCRemoteSwiftPackageReference "WWPlistStore" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 812A74A2307F5FC800287876 /* Products */;
@@ -361,7 +364,7 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		818B425330D2901A00A87EDA /* XCRemoteSwiftPackageReference "WWPlistStore" */ = {
+		81077BAD30D4C8FB00C15F54 /* XCRemoteSwiftPackageReference "WWPlistStore" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/William-Weng/WWPlistStore";
 			requirement = {
@@ -372,9 +375,13 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		818B425430D2901A00A87EDA /* WWPlistStore */ = {
+		81077BAB30D4C89000C15F54 /* WWPlistStore */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 818B425330D2901A00A87EDA /* XCRemoteSwiftPackageReference "WWPlistStore" */;
+			productName = WWPlistStore;
+		};
+		81077BAE30D4C8FB00C15F54 /* WWPlistStore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 81077BAD30D4C8FB00C15F54 /* XCRemoteSwiftPackageReference "WWPlistStore" */;
 			productName = WWPlistStore;
 		};
 		8193A60730D27EE40072D693 /* WWPlistStore */ = {
